@@ -1,0 +1,33 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets & outputs
+dataset/
+dataset*/
+yolo_dataset/
+yolo_dataset*/
+runs/
+output/
+predict/
+debug/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Calibration outputs
+aug_profile.auto.yaml
+aug_profile.auto_report.json
+
+# Virtual environments & IDE
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
